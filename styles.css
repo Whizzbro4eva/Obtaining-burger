@@ -5,6 +5,10 @@
 }
 body{
     background-color : #12372A;
+    background-image: url(first.png), url(second-box-img.png);
+    background-position: 181px 175px, 60px 480px;
+    background-repeat: no-repeat;
+    background-blend-mode: overlay;
 }
 header{
     display : flex;
