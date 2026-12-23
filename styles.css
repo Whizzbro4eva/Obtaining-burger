@@ -1,121 +1,233 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-body{
-    background-color : #12372A;
-    background-image: url(first.png), url(second-box-img.png);
-    background-position: 181px 175px, 60px 480px;
-    background-repeat: no-repeat;
-    background-blend-mode: overlay;
-}
-header{
-    display : flex;
-    gap :10rem;
-    align-items : center;
-    padding : 2rem 3rem;
-}
-.brand{
-    font-family : Lexend Zetta, sans-serif;
-    font-size : 3.1rem;
-    font-weight : 700;
-    color : #FBFADA;
-}
-ul{
-    display : flex;
-    gap : 5rem;
-    list-style-type : none;
-}
-li > a{
-    text-decoration : none;
-    font-family : Sansita Swashed, sans-serif;
-    font-size : 1.6rem;
-    color : #FBFADA;
-}
-main{
-    padding: 5rem 5rem;
-}
-.hero{
-    display: flex;
-    align-items: center;
-}
-.ultimate-h{
-    font-family : Lexend Zetta, sans-serif;
-    font-size : 2rem;
-    font-weight: 700;
-    color : #adbc9f;
-    padding-left : 3rem;
-    text-transform : uppercase;
-    width: 80%;
-    text-align : center;
-}
-.burger-h{
-    font-family : Sansita Swashed, sans-serif;
-    font-size : 6rem;
-    font-weight : 700;
-    color : #FBFADA;
-    text-transform : capitalize;
-}
-.savor-p{
-    color : #adbc9f;
-    font-family : Lexend Zetta, sans-serif;
-    font-size : 1.25rem;
-    text-align : center;
-}
-img{
-    width : 20rem;
-    height : 20rem;
-}
-.small-imgs{
-    display : flex;
-    gap : 2rem;
-    padding : 3rem 13rem;
-}
-.small-img{
-    width : 5rem;
-    height : 5rem;
-}
-h1{
-    text-align: center;
-    font-size: 3rem;
-    color: #FFFFFF;
-    font-family: Lexend Zetta, sans-serif;
-}
-.articles{
-    display: flex;
-    gap: 20px;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-}
-article{
-    height: 18rem;
-    background: linear-gradient(to bottom, #3F5F52, #2C4A3E);
-    width: 16rem;
-    border-radius: 20px;
-}
-.box-img{
-    width: 15rem;
-    height: 15rem;
-    border: none;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
-h2{
-    text-align: center;
-    color: white;
-    font-family: Lexend Zetta;
-    font-size: 1rem;
-}
-#plot{
-    
-    display: grid;
-    grid-template-columns: repeat(4 1fr);
-    gap: 20px; width: 50%;
-    margin: auto;
-    row-gap: 62px;
-}
-.queen{
-    margin-bottom: 20px;
-}
+* { 
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box; 
+} 
+ 
+img { 
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
+} 
+ 
+body { 
+    background-color: #12372A; 
+    color: #FBFADA; 
+    font-family: 'Lexend Zetta', sans-serif; 
+    min-height: 100vh; 
+} 
+ 
+/* Header & Navigation */ 
+header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    flex-wrap: wrap; 
+    gap: 1.5rem; 
+    max-width: 1200px; 
+    margin-inline: auto; 
+    padding: 1.5rem clamp(1rem, 4vw, 3rem); 
+} 
+ 
+.brand { 
+    font-family: 'Lexend Zetta', sans-serif; 
+    font-size: clamp(1.75rem, 4vw, 3rem); 
+    font-weight: 700; 
+    color: #FBFADA; 
+} 
+ 
+ul { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: clamp(1rem, 3vw, 3.5rem); 
+    list-style-type: none; 
+} 
+ 
+li > a { 
+    text-decoration: none; 
+    font-family: 'Sansita Swashed', sans-serif; 
+    font-size: clamp(1.1rem, 2vw, 1.6rem); 
+    color: #FBFADA; 
+    transition: color 0.2s ease; 
+} 
+ 
+li > a:hover { 
+    color: #adbc9f; 
+} 
+ 
+/* Main Container */ 
+main { 
+    max-width: 1200px; 
+    margin-inline: auto; 
+    padding: 2rem clamp(1rem, 4vw, 3rem) 4rem; 
+} 
+ 
+/* ======================== 
+   HOME PAGE (HERO) 
+======================== */ 
+.hero { 
+    display: grid; 
+    grid-template-columns: 1fr; /* Stacked on mobile */ 
+    align-items: center; 
+    gap: 2.5rem; 
+    text-align: center; 
+} 
+ 
+#left { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 1rem; 
+} 
+ 
+.ultimate-h { 
+    font-family: 'Lexend Zetta', sans-serif; 
+    font-size: clamp(1.1rem, 2.5vw, 2rem); 
+    font-weight: 700; 
+    color: #adbc9f; 
+    text-transform: uppercase; 
+    line-height: 1.2; 
+} 
+ 
+.burger-h { 
+    display: block; 
+    font-family: 'Sansita Swashed', sans-serif; 
+    font-size: clamp(3rem, 7vw, 6rem); 
+    font-weight: 700; 
+    color: #FBFADA; 
+    text-transform: capitalize; 
+    line-height: 1.05; 
+    margin-top: 0.25rem; 
+} 
+ 
+.savor-p { 
+    color: #adbc9f; 
+    font-family: 'Lexend Zetta', sans-serif; 
+    font-size: clamp(0.8rem, 1.5vw, 1.1rem); 
+} 
+ 
+.small-imgs { 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 1rem; 
+    margin-top: 1.5rem; 
+} 
+ 
+.small-img { 
+    width: clamp(3.75rem, 8vw, 5.25rem); 
+    height: clamp(3.75rem, 8vw, 5.25rem); 
+    object-fit: cover; 
+    border-radius: 12px; 
+    cursor: pointer; 
+    transition: transform 0.2s ease, outline 0.2s ease; 
+} 
+ 
+.small-img:hover { 
+    transform: translateY(-4px) scale(1.05); 
+    outline: 2px solid #FBFADA; 
+} 
+ 
+#right { 
+    display: flex; 
+    justify-content: center; 
+} 
+ 
+#right img { 
+    width: min(100%, 420px); 
+    height: auto; 
+    filter: drop-shadow(0 18px 35px rgba(0, 0, 0, 0.45)); 
+} 
+ 
+/* ======================== 
+   MENU PAGE (PRODUCT CARDS) 
+======================== */ 
+h1.queen { 
+    text-align: center; 
+    font-size: clamp(2rem, 5vw, 3rem); 
+    color: #FBFADA; 
+    font-family: 'Lexend Zetta', sans-serif; 
+    margin-bottom: 2.5rem; 
+} 
+ 
+.articles, 
+#plot { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+    gap: 1.5rem; 
+    width: 100%; 
+    margin-inline: auto; 
+} 
+ 
+article { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: space-between; 
+    background: linear-gradient(to bottom, #3F5F52, #2C4A3E); 
+    border-radius: 20px; 
+    padding: 1.25rem; 
+    transition: transform 0.2s ease; 
+} 
+ 
+article:hover { 
+    transform: translateY(-6px); 
+} 
+ 
+.box-img { 
+    width: 100%; 
+    max-width: 180px; 
+    aspect-ratio: 1 / 1; 
+    object-fit: contain; 
+    margin-bottom: 1rem; 
+} 
+ 
+article h2 { 
+    text-align: center; 
+    color: #FBFADA; 
+    font-family: 'Lexend Zetta', sans-serif; 
+    font-size: 0.9rem; 
+    line-height: 1.3; 
+} 
+ 
+/* ======================== 
+   TABLET & LAPTOP LAYOUTS 
+======================== */ 
+@media (min-width: 768px) { 
+    header { 
+        flex-wrap: nowrap; 
+    } 
+ 
+    .hero { 
+        grid-template-columns: 1.15fr 1fr; 
+        text-align: left; 
+        padding-top: 2.5rem; 
+    } 
+ 
+    #left { 
+        align-items: flex-start; 
+    } 
+ 
+    .small-imgs { 
+        justify-content: flex-start; 
+    } 
+} 
+ 
+/* Keep 2 cards per row on compact phones if preferred */ 
+@media (max-width: 480px) { 
+    .articles, 
+    #plot { 
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 0.85rem; 
+    } 
+ 
+    article { 
+        padding: 0.85rem; 
+        border-radius: 14px; 
+    } 
+ 
+    article h2 { 
+        font-size: 0.72rem; 
+    } 
+} 
+ 
